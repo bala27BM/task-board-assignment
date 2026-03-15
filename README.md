@@ -96,7 +96,7 @@ http://localhost:4200
 
 ## Working functionalities: 
 ------------------------
-API: 
+Backend
 ---
 GET, POST, DELETE, PUT
 Angular frontend consuming the API
@@ -115,7 +115,7 @@ UI- Angular:
 - Delete task
 - added css for better Look
 
-## vDue to time constraints, the following improvements could be added:
+## Due to time constraints, the following improvements could be added:
 
 Update/Edit task functionality,
 Task status filtering,
